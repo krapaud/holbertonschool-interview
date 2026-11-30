@@ -4,12 +4,23 @@
 
 #define ERROR_CODE 98
 
+/**
+ * print_error - Prints an error message and exits the program
+ *
+ * Return: Nothing
+ */
 static void print_error(void)
 {
 	printf("Error\n");
 	exit(ERROR_CODE);
 }
 
+/**
+ * is_number - Checks if a string contains only digits
+ * @number: string to check
+ *
+ * Return: 1 if the string contains only digits, otherwise 0
+ */
 static int is_number(const char *number)
 {
 	int i;
@@ -24,6 +35,16 @@ static int is_number(const char *number)
 	return (1);
 }
 
+/**
+ * multiply - Multiplies two numbers and stores the result
+ * @first: first number as a string
+ * @second: second number as a string
+ * @result: array where the result digits are stored
+ * @first_len: length of the first number
+ * @second_len: length of the second number
+ *
+ * Return: Nothing
+ */
 static void multiply(const char *first, const char *second, int *result,
 		     int first_len, int second_len)
 {
@@ -41,6 +62,13 @@ static void multiply(const char *first, const char *second, int *result,
 	}
 }
 
+/**
+ * main - Multiplies two positive numbers passed as arguments
+ * @argc: number of command-line arguments
+ * @argv: array of command-line arguments
+ *
+ * Return: 0 on success
+ */
 int main(int argc, char **argv)
 {
 	int first_len, second_len, result_len, i, start;
